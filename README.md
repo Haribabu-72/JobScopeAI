@@ -199,12 +199,6 @@ Open `http://localhost:5173` in your browser.
 
 ---
 
-## 👨‍💻 Author
-
-**Haribabu**
-
-GitHub: [@Haribabu-72](https://github.com/Haribabu-72)
-
 ---
 
 <p align="center">
