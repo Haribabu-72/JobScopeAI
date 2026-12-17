@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Secrets and environment files
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated datasets (recreated by the preprocessing scripts)
+dataset/naukri_cleaned_all.csv
+dataset/naukri_categorized_jobs.csv
+dataset/naukri_it_review.csv

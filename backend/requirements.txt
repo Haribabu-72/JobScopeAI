@@ -1,0 +1,9 @@
+pandas
+numpy
+openpyxl
+fastapi
+uvicorn
+scikit-learn
+pymupdf
+python-docx
+python-multipart
